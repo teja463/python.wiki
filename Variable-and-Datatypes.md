@@ -1,4 +1,4 @@
-# Variables
+## Variables
 ```python
 a = 10 # integer  
 b = 1.23 # float  
@@ -8,11 +8,11 @@ print a
 print b  
 print c  
 ```
-# Indentation
+## Indentation
 
 * statements inside the def must be intended property else you will get lindentation excpetion  
 
-# Comments
+## Comments
 ```python
 # Single line comment
 
@@ -22,7 +22,7 @@ line
 comment  
 """
 ```
-# Airthematic 
+## Airthematic 
 
 ```python
 var1 = 23 + 45
