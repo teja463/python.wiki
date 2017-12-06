@@ -38,4 +38,11 @@ print "Hello " + 3.14
 ```python
 print "Hello " + str(3.14)
 ```
+## String Formatting with %
+* Instead of concatenating the srings you can use % to put the placeholder and later supply the arguments. E.g below
+```python
+name = "Teja"
+age = "25"
+print "Hello %s, Your age is %s" % (name, age)
+```
 
