@@ -15,6 +15,7 @@ print len(name)
 print name.lower()
 print name.upper()
 pring name.isalpha() # checks whether the string consists of alphabetic characters only.
+print name[1:3] # substring from index 1 to 3
 
 str() # Converts other data types in to strings. is equal to String.valueOf(obj) in java. 
 
