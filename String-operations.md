@@ -22,6 +22,20 @@ str(pi) returns string "3.14"
 print str(pi)
 ```
 
-### Dot notation 
+## Dot notation 
 * We used str(len) and .upper(), the difference is . notation can be only used on Strings.   
 * Where as str() can be used on anyother data types  
+## String Concatenation  
+* It works just like java
+```python
+print "Spam " + "and " +"eggs"
+```
+* But you can not concatenate other data types below syntax is not valid  
+```python
+print "Hello " + 3.14 
+```
+* You need to conver it into a string then concantenate it like below 
+```python
+print "Hello " + str(3.14)
+```
+
