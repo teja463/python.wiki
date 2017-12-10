@@ -25,3 +25,17 @@ suitcase.append("shorts")
 print len(suitcase)
 ```
 ### List slicing
+* Just like string to get the characters you use str[2:4]. You can assue strings as a list of characters
+* Similarly you can use the samething form lists as well. This is called list slicing.
+```python
+letters = ['a', 'b', 'c', 'd', 'e']
+slice = letters[1:3]
+print slice # prints b andc
+print letters # prints all characters
+```
+* If you ommit x in the list[x:y] i.e the starting index, it will give treat the index position as zero
+* If you ommit y in the list[x:y] i.e the ending index, it will treat the index position as len(list)
+```python
+list_letters = ['a', 'b', 'c', 'd', 'e']
+print list_letters[:2] # prints a and b
+print list_letters[2:] # prints c, d and e
