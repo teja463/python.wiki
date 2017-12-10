@@ -1,0 +1,27 @@
+## Lists
+* Lists are a datatype you can use to store a collection of different pieces of information as a sequence under a single variable name.
+```python
+list_name = [item_1, item_2]
+empty_list = []
+```
+* You can access an individual item on the list by its index.
+```python
+print list_name[0]
+```
+* A list index behaves like any other variable name! It can be used to access as well as assign values.
+```python
+zoo_animals[0]
+# Gets the value "pangolin"
+zoo_animals[2] = "hyena"
+# Changes "sloth" to "hyena"
+```
+### List Append & List Length
+* You can add itesm to the list by list_name.append() method
+* You can find the lenght of the list by using len(list_name) method
+```python
+suitcase = [] 
+suitcase.append("sunglasses")
+suitcase.append("shorts")
+print len(suitcase)
+```
+### List slicing
