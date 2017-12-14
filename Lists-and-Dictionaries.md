@@ -39,3 +39,13 @@ print letters # prints all characters
 list_letters = ['a', 'b', 'c', 'd', 'e']
 print list_letters[:2] # prints a and b
 print list_letters[2:] # prints c, d and e
+```
+## Search and Insert
+* You can search an element in the list by using index() method. This will return the index position of element
+* You can insert an element in the list by specifing position also using list_items.insert(index, element)
+```python
+animals = ["aardvark", "badger", "duck", "emu", "fennec fox"]
+duck_index = animals.index("duck")
+animals.insert(duck_index,"cobra")
+print animals
+```
