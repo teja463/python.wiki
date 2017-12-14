@@ -1,4 +1,4 @@
-## Lists
+# Lists
 * Lists are a datatype you can use to store a collection of different pieces of information as a sequence under a single variable name.
 ```python
 list_name = [item_1, item_2]
@@ -15,7 +15,7 @@ zoo_animals[0]
 zoo_animals[2] = "hyena"
 # Changes "sloth" to "hyena"
 ```
-### List Append & List Length
+## List Append & List Length
 * You can add itesm to the list by list_name.append() method
 * You can find the lenght of the list by using len(list_name) method
 ```python
@@ -24,7 +24,7 @@ suitcase.append("sunglasses")
 suitcase.append("shorts")
 print len(suitcase)
 ```
-### List slicing
+## List slicing
 * Just like string to get the characters you use str[2:4]. You can assue strings as a list of characters
 * Similarly you can use the samething form lists as well. This is called list slicing.
 ```python
@@ -48,4 +48,22 @@ animals = ["aardvark", "badger", "duck", "emu", "fennec fox"]
 duck_index = animals.index("duck")
 animals.insert(duck_index,"cobra")
 print animals
+```
+
+## Sorting
+* Sorting the list will not return a new list, it just sorts on that list itself
+```python
+list_animals = ["dog", "cat", "fox"]
+list_animals.sort()
+print list_animals
+
+list_nums = [3,1,5,2,7]
+list_nums.sort()
+print list_nums
+```
+# Dictionary
+* Syntax below
+```python
+d = {'key1' : 1, 'key2' : 2, 'key3' : 3}
+print d['key1']
 ```
